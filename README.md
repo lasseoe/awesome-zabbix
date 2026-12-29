@@ -120,6 +120,7 @@ A red ball 🔴 indicates that the resource is written by, maintained or otherwi
 
 - [zabbixctl](https://github.com/lasseoe/zabbixctl) - The most effective way for operating Zabbix servers on the command line.
 - [zabbix-cli](https://github.com/unioslo/zabbix-cli) - Command-line interface for Zabbix
+- [ZeroLog Monitoring Converter](https://github.com/ZerologCH/monitoring-converter) - Local-first Rust/WASM CLI and browser tool for converting monitoring and alert configs between Zabbix, PRTG, Prometheus, Checkmk, Nagios, and Icinga.
 
 **[⬆ back to top](#contents)**
 
